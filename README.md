@@ -1,19 +1,25 @@
 # Number Guessing Game
 
-A command-line number guessing game built with Python. The computer chooses a secret number and the player tries to guess it within a limited number of attempts.
+A beginner-friendly command-line game written in Python. The computer selects a random number, and the player tries to guess it within a limited number of valid attempts.
 
 ## Features
 
-- Random number generation
-- Higher/lower hints after each guess
-- Limited attempts
-- Input validation for non-integer guesses
+- Random secret number for every round
+- Higher/lower hints after each valid guess
+- Input validation for non-numeric and out-of-range entries
+- Invalid entries do not use up a guess
+- Replay option
+- Simple round and win summary
 
 ## Requirements
 
 - Python 3
 
-## Run the game
+## Run locally
+
+1. Clone or download this repository.
+2. Open a terminal in the project folder.
+3. Run:
 
 ```bash
 python game.py
@@ -21,15 +27,20 @@ python game.py
 
 ## How to play
 
-1. Start the program.
-2. Enter a number when prompted.
-3. Read the hint and try again while attempts remain.
-4. The game ends when the number is guessed or attempts run out.
+1. The computer chooses a number between 1 and 20.
+2. Enter a whole number when prompted.
+3. Follow the higher/lower hint.
+4. You have five valid guesses to find the number.
+5. Choose whether to play another round.
 
-## Learning outcomes
+## Customization
 
-This project practises variables, loops, conditionals, the `random` module and handling invalid user input.
+You can change the game settings at the top of `game.py`:
 
-## Author
+- `LOWER_BOUND`: smallest possible secret number
+- `UPPER_BOUND`: largest possible secret number
+- `MAX_ATTEMPTS`: number of valid guesses per round
 
-Somya Choukse — [GitHub](https://github.com/somyachoukse15)
+## Concepts practised
+
+Python functions, loops, conditionals, input validation, the `random` module and basic program flow.
